@@ -76,9 +76,6 @@ docs/             plots used in this README
 - `tb_top.v` tests the UART bridge end to end with a fast baud rate.
 - `fir_fpga.py` generates a 50/150/300 Hz signal plus a 1 kHz tone and random noise, quantizes it to Q1.15, streams it over UART, and compares the returned samples with a bit-exact software model. It also reports SNR before and after filtering.
 
-![Time domain](docs/fir_time_domain.png)
-![Frequency domain](docs/fir_frequency_domain.png)
-
 ## How to run
 
 **Core testbench** (any Verilog simulator, for example Vivado xsim or Icarus Verilog):
@@ -106,9 +103,6 @@ Only the filter core (`fir_symmetric`) goes through the ASIC flow. The UART brid
 
 Stages: synthesis, floorplan, placement, clock-tree synthesis, routing, and final GDS export.
 
-![Final layout](asic/images/final_all.png)
-![IR drop](asic/images/final_ir_drop.png)
-![Congestion](asic/images/final_congestion.png)
 
 Observations:
 
