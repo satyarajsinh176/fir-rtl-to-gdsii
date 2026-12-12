@@ -221,3 +221,41 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ---------- Vivado ----------
+.Xil/
+*.jou
+*.log
+*.str
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.gen/
+*.xpr
+*.bit
+*.bin
+*.dcp
+
+# ---------- Simulation ----------
+xsim.dir/
+*.wdb
+*.vcd
+*.vvp
+*.fst
+
+# ---------- ASIC flow (OpenROAD) scratch ----------
+asic/work/
+asic/objects/
+asic/logs/
+*.odb
+*.def
+
+# ---------- OS / editor junk ----------
+.DS_Store
+Thumbs.db
+*.lnk
+.vscode/
+.idea/
